@@ -1,0 +1,23 @@
+category,food,meal,reason
+iron,Lentils,Breakfast,Provides dietary iron
+iron,Spinach,Lunch,Contains plant-based iron
+iron,Chickpeas,Lunch,Provides iron and protein
+iron,Pumpkin seeds,Snack,Contains iron
+magnesium,Almonds,Snack,Provides magnesium
+magnesium,Bananas,Breakfast,Contains magnesium
+magnesium,Dark leafy greens,Lunch,Provides magnesium
+magnesium,Whole grains,Dinner,Contains magnesium
+hydration,Water,Throughout day,Supports hydration
+hydration,Watermelon,Snack,Contains high water content
+hydration,Cucumber,Salad,Contains high water content
+hydration,Vegetable soup,Dinner,Adds fluids to diet
+anti_inflammatory,Berries,Breakfast,Contains antioxidant compounds
+anti_inflammatory,Walnuts,Snack,Contains omega 3 fats
+anti_inflammatory,Flaxseeds,Breakfast,Contains omega 3 fats
+anti_inflammatory,Leafy vegetables,Lunch,Provides beneficial nutrients
+reduced_sugar,Apple,Snack,Whole fruit alternative to sweets
+reduced_sugar,Unsweetened yogurt,Snack,Lower added sugar option
+reduced_sugar,Oats,Breakfast,Provides dietary fibre
+hormone_support,Beans,Lunch,Provides protein and fibre
+hormone_support,Broccoli,Dinner,Provides vitamins and fibre
+hormone_support,Whole grains,Breakfast,Provides dietary fibre

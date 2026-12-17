@@ -1,0 +1,17 @@
+
+feature,description
+age,Age in years
+bmi,Body Mass Index
+sleep_hours,Average sleep hours
+stress_level,Stress level
+water_intake,Daily water intake
+cycle_phase,Menstrual cycle phase
+activity_level,Physical activity level
+flow_intensity,Menstrual flow intensity
+fatigue,Fatigue severity
+cramps,Menstrual cramps severity
+headache,Headache severity
+bloating,Bloating severity
+acne,Acne severity
+sugar_cravings,Sugar craving severity
+symptom_score,Overall menstrual symptom score
